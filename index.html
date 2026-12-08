@@ -140,6 +140,26 @@
     }
     .links h2.section-label:first-child { margin-top: 8px; }
     .links h2.section-label svg { width: 16px; height: 16px; flex-shrink: 0; }
+    .about {
+      background: var(--bg-soft);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 20px;
+      margin-bottom: 24px;
+      text-align: left;
+    }
+    .about h2 {
+      font-size: 12px; font-weight: 600;
+      letter-spacing: 2px; text-transform: uppercase;
+      color: var(--muted);
+      margin: 0 0 12px;
+    }
+    .about p {
+      color: var(--text);
+      font-size: 15px; line-height: 1.6;
+      margin: 0 0 12px;
+    }
+    .about p:last-child { margin-bottom: 0; }
     .featured {
       background: var(--bg-soft);
       border: 1px solid var(--border);
@@ -179,6 +199,12 @@
       <p class="tagline">Tech Tips &bull; Tutorials &bull; Explained Simply</p>
       <p class="bio">AppSec engineer and creator making hands-on tech tutorials &mdash; cybersecurity, homelab, and the tools I actually use, explained simply.</p>
     </header>
+
+    <section class="about" aria-label="About Tre Island">
+      <h2>About</h2>
+      <p>I&rsquo;m Tre &mdash; a security engineer with 14+ years in cybersecurity and application security, and an Army veteran. I break down tech, homelabs, and security into plain English through hands-on tutorials and projects.</p>
+      <p>Off the keyboard: I&rsquo;ve watched pro wrestling since I was a kid &mdash; and spent about two years wrestling on the Colorado indie scene. I game on console and PC, play billiards (it&rsquo;s all geometry), ride my motorcycle around beautiful Colorado, and tinker with homelabs and self-hosted apps.</p>
+    </section>
 
     <nav class="links" aria-label="Social links">
       <h2 class="section-label"><svg viewBox="0 0 24 24" fill="none" stroke="#2dd4bf" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="2"/><polygon points="10 9 15 12 10 15" fill="#2dd4bf" stroke="none"/></svg>Watch</h2>
