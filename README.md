@@ -19,6 +19,11 @@ At the registrar (Namecheap), add a CNAME record:
 |-------|-------|---------------------|
 | links | CNAME | treisland.github.io |
 
+## Deploy
+
+Published with GitHub Pages from the `main` branch; a push to `main`
+rebuilds the site.
+
 ## Editing links
 
 All links live in `index.html` — each button is one `<a>` tag, so updating
